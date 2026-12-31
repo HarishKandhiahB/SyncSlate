@@ -1,0 +1,7 @@
+# Runtime: only the Python standard library (socket, threading, tkinter, json).
+# Optional, for image insertion and PNG/PDF export:
+pillow>=9.1
+# Optional, for voice chat (bundles the PortAudio library - no separate install needed):
+sounddevice>=0.4.6
+# Build-time only, to produce the standalone executables:
+pyinstaller>=6.0
