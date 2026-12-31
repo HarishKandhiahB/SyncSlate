@@ -1,7 +1,6 @@
-<<<<<<< HEAD
+HEAD
 # SyncSlate
 A LAN-only, multi-user collaborative whiteboard built with Python and Tkinter. One computer hosts a board, and others on the same network join and draw on it together. No internet connection is needed.
-=======
 # SyncSlate — LAN Collaborative Whiteboard
 
 A standalone, server-based, multi-user whiteboard that works **only over a Local Area
@@ -211,4 +210,3 @@ anything drawn while offline. Rooms are saved atomically to disk every 3 s.
 the server; every operation validated (types, sizes, ids); removed users are banned by token.
 
 Run the tests: `python -m tests.test_sync`
->>>>>>> e426431 (Initial commit: SyncSlate LAN collaborative whiteboard)
